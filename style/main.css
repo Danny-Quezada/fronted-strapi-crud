@@ -1,0 +1,13 @@
+/* Detalle visual mínimo */
+#estado {
+  transition: opacity .25s ease, color .25s ease;
+}
+#estado.cargando {
+  color: #0d6efd;
+}
+#estado.error {
+  color: #dc3545;
+}
+#estado.ok {
+  color: #198754;
+}
